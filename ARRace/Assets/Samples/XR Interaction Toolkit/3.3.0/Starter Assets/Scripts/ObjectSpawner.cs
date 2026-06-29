@@ -95,9 +95,8 @@ namespace UnityEngine.XR.Interaction.Toolkit.Samples.StarterAssets
 
         public event Action<GameObject> objectSpawned;
 
-        // ====== ДОБАВЛЕНО ======
         private GameObject currentCar;
-        // ========================
+
 
         void Awake()
         {

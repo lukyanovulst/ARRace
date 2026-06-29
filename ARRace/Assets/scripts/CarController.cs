@@ -103,10 +103,9 @@ public class CarController : MonoBehaviour
         engineSource.volume = volume;
     }
 
-    // ====== УДАЛЕНИЕ ПО КООРДИНАТЕ Y ======
     void Update()
     {
-        // Если машина упала ниже -1 по Y — удаляем
+        // Если машина упала ниже -15 по Y — удаляем
         if (transform.position.y < -15f)
         {
             Destroy(gameObject);
